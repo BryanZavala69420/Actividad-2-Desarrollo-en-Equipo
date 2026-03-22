@@ -34,7 +34,7 @@ def Crear_Producto(Nombre, Precio):
             "Precio": Precio
         }
         
-        Respuesta = requests.post(URL, json=Datos)
+        Respuesta = requests.post(CocoDelTF2, json=Datos)
 
         if Respuesta.status_code == 201:
             print("Se inserto el producto")
