@@ -1,0 +1,1 @@
+Mantenganse seguros de instalar Flask con: pip install flask y requests con pip install requests
